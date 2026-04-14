@@ -1,0 +1,16 @@
+[project]
+name = "stock-analyzer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.115.0",
+    "httpx>=0.28.1",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pip>=26.0.1",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.44.0",
+    "yfinance>=1.2.2",
+]
